@@ -1,5 +1,7 @@
 
 import './App.css'
+import Footer from './components/Footer'
+import Navbar from './components/Navbar'
 
 function App() {
   
@@ -7,9 +9,9 @@ function App() {
   return (
     <>
 
-      <h1 className='text-2xl'>
-        somethimg
-      </h1>
+      <Navbar></Navbar>
+
+      <Footer></Footer>
 
     </>
   )
